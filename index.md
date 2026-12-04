@@ -11,4 +11,4 @@ It is for authorized DataWise personnel only and is not offered to other organiz
 - [End-user license agreement](terms/)
 - [Privacy policy](privacy/)
 
-Questions: [contact email](mailto:info@wearedatawise.com)
+Questions: [info@wearedatawise.com](mailto:info@wearedatawise.com)
