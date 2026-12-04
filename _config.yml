@@ -1,0 +1,5 @@
+# GitHub Pages settings for the DataWise Almanac link policy pages.
+# The site is built by GitHub Pages (Jekyll) from the Markdown files in this folder.
+title: DataWise Almanac link
+description: Internal integration between DataWise Consulting's QuickBooks Online company and the DataWise Almanac
+theme: jekyll-theme-primer
